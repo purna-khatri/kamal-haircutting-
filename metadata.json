@@ -1,0 +1,6 @@
+{
+  "name": "Kamal Hair Cutting",
+  "description": "Real-time appointment booking, live queue, hairstyle showcase, and shop management system for Kamal Hair Cutting in Rukum West, Sanibheri–Simli, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
