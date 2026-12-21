@@ -61,6 +61,33 @@ docs/LARAGON_SETUP.md     Apache alias / Laragon routing guide
 
 ---
 
+
+## Project Screenshots
+#Homepage
+<img width="1887" height="876" alt="image" src="https://github.com/user-attachments/assets/4cc8816a-9ef1-4ca6-99e8-3d4fc11cd8a7" />
+
+## Booking Page 
+<img width="1777" height="880" alt="image" src="https://github.com/user-attachments/assets/727cd066-1dc5-45a1-9bf7-47d1411f94cf" />
+
+##Team 
+<img width="1775" height="862" alt="image" src="https://github.com/user-attachments/assets/8131e13f-3847-4bc1-b0de-e337a0f5c93b" />
+
+## Admin Login Page 
+
+<img width="1912" height="865" alt="image" src="https://github.com/user-attachments/assets/54f074c9-23ef-45b6-bb18-bafdbe140b08" />
+
+## Customer Signup Page 
+<img width="1911" height="881" alt="image" src="https://github.com/user-attachments/assets/ceeee06c-22a4-4695-a8a2-171242e184c3" />
+
+## Admin Dashboard 
+
+<img width="1907" height="876" alt="image" src="https://github.com/user-attachments/assets/1d2bae2a-5ab8-483b-9bbe-b2668759c02d" />
+
+
+
+
+
+
 ## Getting started
 
 ### Prerequisites
@@ -197,3 +224,16 @@ The router also accepts Laragon-style prefixes such as `/kamal-hair-cutting/admi
 | Port `3000` already in use | Set `PORT` in `.env` and use the new port in the browser. |
 | Changes to `.env` not applied | Restart `npm run dev`. |
 | Blank page under Laragon | Check the aliases in `docs/LARAGON_SETUP.md`. |
+
+## Business Information
+
+- **Business:** Kamal Hair Cutting
+- **Location:** Sanibheri–Simli, Rukum West, Nepal
+- **Phone:** +977 9829839069
+- **Email:** kamalhair12@gmail.com
+
+## Security Notice
+
+- Never commit `.env` files or secret credentials.
+- Runtime customer data and uploaded files should remain private.
+- Configure Google OAuth credentials before enabling Google Sign-In.
